@@ -100,15 +100,6 @@ vim.api.nvim_create_autocmd("FileType", {
 	end,
 })
 
--- PLUGINS
-cmd.packadd("nvim.undotree")
-cmd.packadd("nvim.difftool")
-
--- UI
--- Color Scheme
-o.background = "dark"
-cmd("colorscheme default")
-
 -- Highlight when yanking
 api.nvim_create_autocmd("TextYankPost", {
 	desc = "Highlight when yanking (copying) text",
@@ -117,6 +108,15 @@ api.nvim_create_autocmd("TextYankPost", {
 		vim.highlight.on_yank()
 	end,
 })
+
+-- PLUGINS
+cmd.packadd("nvim.undotree")
+cmd.packadd("nvim.difftool")
+
+-- UI
+-- Color Scheme
+o.background = "dark"
+cmd("colorscheme default")
 
 -- Transparency
 api.nvim_set_hl(0, "Normal", { bg = "none" })

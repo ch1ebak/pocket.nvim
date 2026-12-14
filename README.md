@@ -1,6 +1,6 @@
 # POCKET.NVIM
 A minimal, portable, Neovim configuration.
-![](https://raw.githubusercontent.com/ch1ebak/pocket.nvim/refs/heads/main/screenshots/pocketnvim.png)
+![](https://raw.githubusercontent.com/ch1ebak/pocket.nvim/refs/heads/main/screenshots/pocketnvim_02.png)
 
 
 ## About
